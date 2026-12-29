@@ -1,14 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" role="img" aria-label="Agency Reporting AI project card">
-  <rect width="560" height="220" rx="22" fill="#0B1020"/>
-  <rect x="1" y="1" width="558" height="218" rx="21" fill="none" stroke="#26345E"/>
-  <circle cx="492" cy="28" r="78" fill="#22D3EE" opacity="0.14"/>
-  <g fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-    <path d="M408 158 L448 118 L478 136 L522 84"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="260" viewBox="0 0 560 260" role="img" aria-label="Agency Reporting AI, product MVP, white-label client reporting for agencies, Next.js KPI anomalies validation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1020"/><stop offset="1" stop-color="#101C34"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.32"/><stop offset="1" stop-color="#6366F1" stop-opacity="0.02"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1B2748" opacity="0.5"/></pattern>
+    <clipPath id="clip"><rect width="560" height="260" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="560" height="260" fill="url(#bg)"/><rect width="560" height="260" fill="url(#grid)"/>
+    <circle cx="516" cy="4" r="126" fill="#22D3EE" opacity="0.14"/><circle cx="548" cy="252" r="98" fill="#6366F1" opacity="0.16"/>
   </g>
-  <g fill="#6366F1"><circle cx="408" cy="158" r="6"/><circle cx="448" cy="118" r="6"/><circle cx="478" cy="136" r="6"/><circle cx="522" cy="84" r="6"/></g>
-  <text x="34" y="58" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#22D3EE">PRODUCT MVP</text>
-  <text x="34" y="104" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#F8FAFC">Agency Reporting AI</text>
-  <text x="34" y="140" font-family="Inter, Arial, sans-serif" font-size="19" fill="#CBD5E1">White-label client reporting</text>
-  <text x="34" y="168" font-family="Inter, Arial, sans-serif" font-size="19" fill="#94A3B8">for web and marketing agencies.</text>
-  <text x="34" y="198" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">Next.js · KPI · anomalies · validation</text>
+  <rect x="1" y="1" width="558" height="258" rx="23" fill="none" stroke="#2B3A63"/>
+  <g font-family="Inter, ui-sans-serif, Arial, sans-serif">
+    <rect x="34" y="32" width="142" height="30" rx="15" fill="#0D162B" stroke="#2B3A63"/>
+    <circle cx="52" cy="47" r="4" fill="#34D399"/>
+    <text x="64" y="52" font-size="13" font-weight="800" letter-spacing="2" fill="#7DD3FC">PRODUCT MVP</text>
+    <text x="34" y="108" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Agency Reporting AI</text>
+    <text x="34" y="144" font-size="20" fill="#CBD5E1">White-label client reporting</text>
+    <text x="34" y="172" font-size="20" fill="#8FA0B8">for web and marketing agencies.</text>
+
+    <!-- KPI dashboard motif -->
+    <g>
+      <rect x="354" y="72" width="172" height="112" rx="18" fill="#0D162B" stroke="#2B3A63"/>
+      <text x="374" y="98" font-size="12" font-weight="750" letter-spacing="1.5" fill="#7C8AA5">CLIENT KPI</text>
+      <rect x="472" y="84" width="34" height="20" rx="10" fill="#123524"/><text x="480" y="98" font-size="11" font-weight="800" fill="#34D399">OK</text>
+      <path d="M374 154 C398 128 414 146 434 122 C452 102 474 132 506 106 L506 166 L374 166 Z" fill="url(#area)"/>
+      <path d="M374 154 C398 128 414 146 434 122 C452 102 474 132 506 106" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#0B1020" stroke="#22D3EE" stroke-width="3"><circle cx="434" cy="122" r="5"/><circle cx="506" cy="106" r="5"/></g>
+      <rect x="374" y="196" width="72" height="28" rx="14" fill="#0D162B" stroke="#334155"/>
+      <circle cx="390" cy="210" r="4" fill="#FBBF24"/><text x="400" y="215" font-size="12" font-weight="700" fill="#E2E8F0">Alert</text>
+      <rect x="456" y="196" width="70" height="28" rx="14" fill="#0D162B" stroke="#334155"/>
+      <path d="M468 210 l5 5 l9 -10" fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round"/><text x="486" y="215" font-size="12" font-weight="700" fill="#E2E8F0">Valid</text>
+    </g>
+
+    <text x="34" y="228" font-size="16" font-weight="700" fill="#E2E8F0">Next.js · KPI · anomalies · validation</text>
+    <text x="34" y="248" font-size="13" fill="#64748B">Demo data · simulated commentary · human review</text>
+  </g>
 </svg>
