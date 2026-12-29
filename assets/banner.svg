@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Yoann Mauline, front-end developer, React Next.js TypeScript">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="0.55" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#111936"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="42" r="150" fill="#6366F1" opacity="0.16"/>
+  <circle cx="1120" cy="260" r="120" fill="#22D3EE" opacity="0.10"/>
+  <g stroke="#1E2A4A" stroke-width="1">
+    <path d="M0 250 H1200"/><path d="M0 210 H1200"/><path d="M0 170 H1200"/>
+    <path d="M850 0 V300"/><path d="M930 0 V300"/><path d="M1010 0 V300"/><path d="M1090 0 V300"/>
+  </g>
+  <rect x="64" y="58" width="54" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="128" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700" fill="#F8FAFC">Yoann Mauline</text>
+  <text x="66" y="172" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#CBD5E1">Front-end developer · React · Next.js · TypeScript</text>
+  <text x="66" y="216" font-family="Inter, Arial, sans-serif" font-size="21" fill="#94A3B8">Product interfaces, dashboards, design systems and accessible front-end quality.</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">
+    <rect x="64" y="238" width="92" height="34" rx="17" fill="#0F172A" stroke="#334155"/><text x="86" y="260" fill="#E2E8F0">Paris</text>
+    <rect x="168" y="238" width="150" height="34" rx="17" fill="#0F172A" stroke="#334155"/><text x="190" y="260" fill="#E2E8F0">Dataviz</text>
+    <rect x="330" y="238" width="190" height="34" rx="17" fill="#0F172A" stroke="#334155"/><text x="352" y="260" fill="#E2E8F0">Design systems</text>
+    <rect x="532" y="238" width="170" height="34" rx="17" fill="#0F172A" stroke="#334155"/><text x="554" y="260" fill="#E2E8F0">Accessibility</text>
+  </g>
+</svg>

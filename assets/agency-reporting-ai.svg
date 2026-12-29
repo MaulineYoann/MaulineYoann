@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" role="img" aria-label="Agency Reporting AI project card">
+  <rect width="560" height="220" rx="22" fill="#0B1020"/>
+  <rect x="1" y="1" width="558" height="218" rx="21" fill="none" stroke="#26345E"/>
+  <circle cx="492" cy="28" r="78" fill="#22D3EE" opacity="0.14"/>
+  <g fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M408 158 L448 118 L478 136 L522 84"/>
+  </g>
+  <g fill="#6366F1"><circle cx="408" cy="158" r="6"/><circle cx="448" cy="118" r="6"/><circle cx="478" cy="136" r="6"/><circle cx="522" cy="84" r="6"/></g>
+  <text x="34" y="58" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#22D3EE">PRODUCT MVP</text>
+  <text x="34" y="104" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#F8FAFC">Agency Reporting AI</text>
+  <text x="34" y="140" font-family="Inter, Arial, sans-serif" font-size="19" fill="#CBD5E1">White-label client reporting</text>
+  <text x="34" y="168" font-family="Inter, Arial, sans-serif" font-size="19" fill="#94A3B8">for web and marketing agencies.</text>
+  <text x="34" y="198" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#E2E8F0">Next.js · KPI · anomalies · validation</text>
+</svg>
