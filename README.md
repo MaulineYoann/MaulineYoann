@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yoann-mauline/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Yoann_Mauline-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.malt.fr/profile/yoyaw"><img alt="Malt" src="https://img.shields.io/badge/Malt-yoyaw-FF5C5C?style=for-the-badge" /></a>
-  <a href="mailto:maulineyoann@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-maulineyoann%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/yoann-mauline/"><img alt="LinkedIn" src="./assets/linkedin.svg" height="44" /></a>
+  <a href="https://www.malt.fr/profile/yoyaw"><img alt="Malt" src="./assets/malt.svg" height="44" /></a>
+  <a href="mailto:maulineyoann@gmail.com"><img alt="Email" src="./assets/email.svg" height="44" /></a>
 </p>
 
 <p align="center">
