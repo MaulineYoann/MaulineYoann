@@ -51,16 +51,6 @@
 | **Front-end quality** | Strict TypeScript, unit/integration/end-to-end tests, CI/CD, accessibility |
 | **Supervised AI** | AI for speed, verification before trust, human validation where output matters |
 
-## Experience
-
-| Role | Context |
-| --- | --- |
-| **Spotlight Earth** | Sole front-end developer on a SaaS data visualisation and CO2 monitoring product built from scratch. |
-| **OpenWeb / Adyoulike** | Front-end developer on a native advertising dashboard connected to a network of 1,000+ media publishers. |
-| **Evestel** | Sole front-end developer. |
-
-4+ years of front-end experience, based in Paris. French native, professional English.
-
 ## How I work
 
 - Small, clear components over clever abstractions.
